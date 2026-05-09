@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Invoice - ORD-2026-0420</title>
+    <style>
+        @page {
+            margin: 30px 40px;
+        }
+
+        body {
+            font-family: 'Helvetica', 'Arial', sans-serif;
+            color: #333;
+            background-color: #fff;
+            margin: 0;
+            padding: 0;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .header-table {
+            width: 100%;
+            margin-bottom: 25px;
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #111;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .invoice-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #111;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            text-align: right;
+        }
+
+        .invoice-subtitle {
+            font-size: 13px;
+            font-weight: bold;
+            font-style: italic;
+            text-align: right;
+            color: #555;
+        }
+
+        .info-section {
+            width: 100%;
+            margin-bottom: 20px;
+            border-top: 2px solid #111;
+            padding-top: 12px;
+        }
+
+        .info-label {
+            font-size: 10px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-value {
+            font-size: 12px;
+            color: #111;
+            font-weight: 600;
+        }
+
+        .items-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .items-table th {
+            background-color: #111;
+            color: #fff;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        .items-table th:last-child,
+        .items-table th:nth-child(3),
+        .items-table th:nth-child(2) {
+            text-align: right;
+        }
+
+        .items-table td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            vertical-align: top;
+        }
+
+        .items-table td:last-child,
+        .items-table td:nth-child(3),
+        .items-table td:nth-child(2) {
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-name {
+            font-weight: bold;
+            font-size: 13px;
+            color: #111;
+        }
+
+        .item-desc {
+            font-size: 11px;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .feature-list {
+            margin: 6px 0 0 0;
+            padding: 0 0 0 18px;
+            font-size: 11px;
+            color: #555;
+        }
+
+        .feature-list li {
+            margin-bottom: 2px;
+        }
+
+        .total-section {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .total-box {
+            float: right;
+            width: 280px;
+        }
+
+        .total-row {
+            padding: 6px 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .total-row-label {
+            color: #555;
+            font-size: 11px;
+        }
+
+        .total-row-value {
+            float: right;
+            color: #111;
+            font-weight: 600;
+            font-size: 12px;
+        }
+
+        .grand-total {
+            background-color: #111;
+            color: #fff;
+            padding: 10px 12px;
+            margin-top: 3px;
+        }
+
+        .grand-total-label {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .grand-total-value {
+            float: right;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .payment-section {
+            margin-top: 30px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+        }
+
+        .section-title {
+            font-size: 11px;
+            font-weight: bold;
+            color: #111;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .payment-info {
+            font-size: 11px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .bank-info {
+            font-size: 11px;
+            color: #555;
+        }
+
+        .bank-info strong {
+            color: #111;
+        }
+
+        .footer {
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 12px;
+            text-align: center;
+            color: #aaa;
+            font-size: 9px;
+        }
+
+        .clear { clear: both; }
+    </style>
+</head>
+
+<body>
+    
+    <table class="header-table">
+        <tr>
+            <td width="50%" style="vertical-align: top;">
+                <div class="brand-name">HeyLook</div>
+            </td>
+            <td width="50%" style="vertical-align: top;">
+                <div class="invoice-title">INVOICE</div>
+                <div class="invoice-subtitle">Company Profile Video</div>
+            </td>
+        </tr>
+    </table>
+
+    
+    <table class="info-section">
+        <tr>
+            <td width="50%" style="vertical-align: top; padding-right: 20px;">
+                <p class="info-label">Invoice To :</p>
+                <p class="info-value" style="font-size: 14px;">SMK ABDI NEGARA TUBAN</p>
+            </td>
+            <td width="50%" style="vertical-align: top; text-align: right;">
+                                <p style="margin: 0; font-size: 11px; color: #555;">Email : heylookc@gmail.com</p>
+                                                <p style="margin: 0; font-size: 11px; color: #555;">Telp : +62-812-5914-7822 (Yudha)</p>
+                                                <p style="margin: 0; font-size: 11px; color: #555;">Perum Gedongombo Blok I-12, Kec. Semanding, Kab. Tuban, Jawa Timur</p>
+                            </td>
+        </tr>
+    </table>
+
+    
+    <table class="items-table">
+        <thead>
+            <tr>
+                <th style="width: 50%;">Deskripsi Item</th>
+                <th style="width: 18%;">Harga</th>
+                <th style="width: 12%;">Hari</th>
+                <th style="width: 20%;">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+            <tr>
+                <td>
+                    <div class="item-name">Company Profile Video</div>
+                    
+                                    </td>
+                <td>Rp 0</td>
+                <td>1</td>
+                <td>Rp 0</td>
+            </tr>
+
+            
+                    </tbody>
+    </table>
+
+    
+    <div class="total-section">
+        <div class="total-box">
+            
+            <div class="grand-total">
+                <span class="grand-total-label">TOTAL</span>
+                <span class="grand-total-value">Rp 0</span>
+                <div class="clear"></div>
+            </div>
+        </div>
+        <div class="clear"></div>
+    </div>
+
+    
+    <div class="payment-section">
+        <table width="100%">
+            <tr>
+                <td width="50%" style="vertical-align: top;">
+                    <div class="section-title">Pembayaran & Termin</div>
+                    <div class="payment-info">
+                                                Pelunasan saat selesai <strong>Take video</strong>
+                    </div>
+                </td>
+                <td width="50%" style="vertical-align: top;">
+                                        <div class="section-title">Metode Pembayaran</div>
+                    <div class="bank-info">
+                                                Bank <strong>Bank BRI</strong><br>
+                                                                        6570 0102 2835 537
+                                                <strong>(Wira Yudha)</strong>
+                                                                    </div>
+                                    </td>
+            </tr>
+        </table>
+    </div>
+
+    
+    
+    
+    <div class="footer">
+        <p>HeyLook &mdash; Cinematic Videography</p>
+        <p>Invoice #INV-ORD-2026-0420 &bull; Digenerate pada 21 April 2026, 12:02 WIB</p>
+    </div>
+</body>
+
+</html>
